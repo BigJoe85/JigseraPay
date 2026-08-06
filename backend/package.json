@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "JigseraPay",
+  "homepage": "https://github.com/BigJoe85/JigseraPay#readme",
+  "bugs": {
+    "url": "https://github.com/BigJoe85/JigseraPay/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BigJoe85/JigseraPay.git"
+  },
+  "license": "ISC",
+  "author": "Josh Gina Richard Sharon",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.1",
+    "nodemon": "^3.1.14"
+  },
+  "allowScripts": {
+    "dotenv@17.4.2": true,
+    "mongoose@9.9.1": true,
+    "jsonwebtoken@9.0.3": true
+  }
+}
