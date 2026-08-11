@@ -18,15 +18,21 @@
     "start": "nodemon server.js"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.1",
+    "nodemailer": "^9.0.5",
     "nodemon": "^3.1.14"
   },
   "allowScripts": {
     "dotenv@17.4.2": true,
     "mongoose@9.9.1": true,
-    "jsonwebtoken@9.0.3": true
+    "jsonwebtoken@9.0.3": true,
+    "bcrypt@6.0.0": true,
+    "cookie-parser@1.4.7": true,
+    "nodemailer@9.0.5": true
   }
 }
