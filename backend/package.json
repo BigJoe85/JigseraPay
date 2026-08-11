@@ -1,4 +1,4 @@
- {
+{
   "name": "backend",
   "version": "1.0.0",
   "description": "JigseraPay",
@@ -18,10 +18,13 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "express-rate-limit": "^8.6.2",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.1",
+    "morgan": "^1.11.0",
     "nodemon": "^3.1.14"
   },
   "allowScripts": {
